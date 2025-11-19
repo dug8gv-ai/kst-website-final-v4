@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokenomics - KST</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .token-metric {
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            background-color: #2A2A44; /* Darker than card color */
+            border-left: 5px solid var(--color-primary);
+            box-shadow: 0 0 10px rgba(0, 163, 255, 0.3);
+        }
+        .token-metric h3 {
+            color: var(--color-secondary);
+        }
+        .token-metric p {
+            font-size: 1.1em;
+            color: #C0C0D4;
+        }
+        .math-block {
+            background-color: #12121F;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border: 1px dashed var(--color-accent);
+            font-family: monospace;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="rain"></div> 
+    
+    <header class="main-header">
+        <div class="logo">KST</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tokenomics.html">Tokenomics</a></li>
+                <li><a href="roadmap.html">Roadmap</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="tokenomics-content" class="hero-section" style="padding: 100px 5% 70px; min-height: 70vh;">
+        <h1 style="text-shadow: none;">KST Tokenomics & Mathematical Distribution</h1>
+        <p style="font-size: 1.1em; color: var(--color-secondary);">The backbone of our decentralized reward system on the Base L2 network.</p>
+        
+        <div class="features-section" style="justify-content: center; gap: 40px; margin-top: 50px; max-width: 1200px;">
+            
+            <div class="feature-card" style="width: 100%; max-width: 900px; text-align: left;">
+                <h3 style="color: var(--color-primary);">1. Total Supply and Allocation</h3>
+                <div class="token-metric">
+                    <h3>Total Supply: 8,000,000,000 KST</h3>
+                    <p>The maximum supply is fixed at eight billion KST, ensuring scarcity and providing a large enough pool for sustained rewards over the long term.</p>
+                </div>
+
+                <div class="token-metric">
+                    <h3>Mathematical Breakdown (Allocation)</h3>
+                    <div class="math-block">
+                        <ul>
+                            <li>**Community Rewards (60%):** $8,000,000,000 \times 0.60 = 4,800,000,000 \text{ KST}$</li>
+                            <li>**Foundation Reserve (20%):** $8,000,000,000 \times 0.20 = 1,600,000,000 \text{ KST}$</li>
+                            <li>**Liquidity Pool (10%):** $8,000,000,000 \times 0.10 = 800,000,000 \text{ KST}$</li>
+                            <li>**Team & Advisors (10%):** $8,000,000,000 \times 0.10 = 800,000,000 \text{ KST}$</li>
+                        </ul>
+                    </div>
+                    <p>Total allocated: $4.8B + 1.6B + 0.8B + 0.8B = 8,000,000,000 \text{ KST}$</p>
+                </div>
+            </div>
+
+            <div class="feature-card" style="width: 100%; max-width: 900px; text-align: left;">
+                <h3 style="color: var(--color-primary);">2. Reward Mechanism (Weekly Distribution)</h3>
+                <div class="token-metric">
+                    <h3>Weekly Reward Pool: 75,000 KST</h3>
+                    <p>75,000 KST are distributed every week from the Community Rewards pool to active contributors. This ensures consistent reward emissions.</p>
+                    <div class="math-block">
+                        $$ \text{Contributor Share} = \left( \frac{\text{Individual Score}}{\text{Total Community Score}} \right) \times 75,000 \text{ KST} $$
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <footer class="main-footer">
+        <p>&copy; 2025 Knowledge Share Decentralized Platform. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const rainContainer = document.querySelector('.rain');
+        const totalDrops = 100;
+
+        for (let i = 0; i < totalDrops; i++) {
+            const drop = document.createElement('span');
+            drop.style.left = `${Math.random() * 100}%`;
+            drop.style.animationDelay = `${Math.random() * 5}s`; 
+            drop.style.animationDuration = `${5 + Math.random() * 3}s`; 
+            rainContainer.appendChild(drop);
+        }
+    </script>
+</body>
+</html>
